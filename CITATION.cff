@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this living dataset in journalism, research, benchmarks, or AI workflows, please cite it using the metadata below."
+type: dataset
+title: "Airline Baggage Fee & Cabin Size Index 2026"
+version: "2026.12.23"
+date-released: "2026-12-23"
+license: "CC0-1.0"
+repository-code: "https://github.com/DONJELESEIN/airline-baggage-fee-index-2026"
+url: "https://cabinfitcheck.com/"
+abstract: "Live Watchdog-verified dataset of flagship airline carry-on dimensions, personal item rules, cabin weight caps, and boarding gate baggage fees (2026), paired with CabinFitCheck 125-airline global audit."
+authors:
+  - name: "CabinFitCheck"
+    website: "https://cabinfitcheck.com/"
+keywords:
+  - "airlines"
+  - "baggage fees"
+  - "carry-on dimensions"
+  - "aviation consumer index"
+  - "CabinFitCheck"
+  - "2026"
