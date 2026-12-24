@@ -1,0 +1,33 @@
+{
+  "title": "Airline Baggage Fee & Cabin Size Index (2026)",
+  "description": "CC0-1.0 benchmark dataset of 2026 airline carry-on dimensions, under-seat personal item allowances, cabin weight caps, and airport gate-check fees, paired with a 125-airline global audit CSV. Companion dataset for CabinFitCheck (https://cabinfitcheck.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "airlines",
+    "baggage-allowance",
+    "aviation",
+    "travel-data",
+    "open-data",
+    "dataset",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cabinfitcheck.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cabinfitcheck.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
